@@ -3,14 +3,14 @@
 Someone poured their heart into three paragraphs. The reply was: k.
 This program writes the excuse to /output/entry.txt.
 
-The joke: the reply was not laziness, it was democracy — the thumb
-held an election and the thoughtful draft lost to a single letter.
+The joke: the reply was not laziness, it was a coup — the thumb
+seized power and the thoughtful draft never stood a chance.
 """
 
 import os
 from pathlib import Path
 
-LINE = "I read all three paragraphs twice, wrote a thoughtful reply in my head, then my thumb held a vote and k won by a landslide."
+LINE = "I read all three paragraphs twice, drafted a heartfelt reply in my head, then my thumb staged a coup and k seized power."
 
 OUTPUT_DIR = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
 

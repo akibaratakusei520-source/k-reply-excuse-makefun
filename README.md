@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/akibaratakusei520-source/k-reply-excuse-makefun/rank.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
 [![reward](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/akibaratakusei520-source/k-reply-excuse-makefun/reward.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707?utm_source=github&utm_medium=readme&utm_campaign=u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
 
-Someone poured their heart into three paragraphs. The reply was: k. This entry offers the excuse — the reply was not laziness, it was democracy: the thumb held a vote and the thoughtful draft lost to a single letter.
+Someone poured their heart into three paragraphs. The reply was: k. This entry offers the excuse — the reply was not laziness, it was a coup: the thumb seized power and the thoughtful draft never stood a chance.
 
 ## The line
 
-> I read all three paragraphs twice, wrote a thoughtful reply in my head, then my thumb held a vote and k won by a landslide.
+> I read all three paragraphs twice, drafted a heartfelt reply in my head, then my thumb staged a coup and k seized power.
 
 ## Run it
 
